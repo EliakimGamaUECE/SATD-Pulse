@@ -1,6 +1,6 @@
 import pandas as pd
 
-arquivo = "dataset.csv"
+arquivo = "dataset_SATD_Pulse.csv"
 
 df = pd.read_csv(arquivo)
 df.columns = df.columns.str.strip()
